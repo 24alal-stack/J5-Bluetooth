@@ -6,7 +6,7 @@ I built this Windows app to read Bluetooth diagnostics from the T-Box in my Aust
 
 [Download J5 Bluetooth 3.1 for Windows](https://github.com/24alal-stack/J5-Bluetooth/releases/download/v3.1/J5-Bluetooth-EN-Portable.zip) · [Release notes](https://github.com/24alal-stack/J5-Bluetooth/releases/tag/v3.1)
 
-Sign in with the GitHub account that accepted the invitation. Extract the ZIP, then run **J5-Bluetooth-EN.exe**. You don't need Python, Codex or a CarLinko account.
+Extract the ZIP, then run **J5-Bluetooth-EN.exe**. You don't need Python, Codex or a CarLinko account.
 
 ## Check your own car
 
